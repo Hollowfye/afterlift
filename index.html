@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Afterlift — Air Control</title>
+<meta name="theme-color" content="#111314">
+<link rel="stylesheet" href="afterlift.css">
+<script defer src="turntable.js"></script>
+<script defer src="shop.js"></script>
+<a href="#gear" class="skip">Skip to gear</a>
+<div class="backdrop" aria-hidden="true"><video id="ambient" poster="film-cover.jpg" muted playsinline preload="metadata"></video></div>
+<header><a class="brand" href="#top" aria-label="Afterlift home"><i aria-hidden="true"></i>AFTERLIFT</a><nav aria-label="Main"><button class="navlink" id="nav-film">Film room</button><a href="#gear">Gear studio</a><a href="#spotted">Spotted</a></nav></header>
+<main>
+<section class="hero" id="top" aria-labelledby="title">
+<div class="hero-copy"><p class="eyebrow"><span class="rule"></span> Freestyle collection</p>
+<h1 id="title">AIR<br><em>CONTROL</em></h1>
+<div class="hero-actions"><button class="lime" id="watch"><i class="play" aria-hidden="true"></i> Watch full film</button><button class="glass" id="motion">Play background</button></div>
+<div class="hero-live"><a class="now-chip" id="now-chip" href="#spotted" hidden><small>On screen now</small><b id="now-title"></b><span id="now-count"></span><i aria-hidden="true">↓</i></a>
+<a class="landed" id="hero-landed" href="#spotted"><small><b>Landed</b><span class="landed-look"></span></small><strong>Shop this run <i aria-hidden="true">→</i></strong><span class="landed-count"></span><i class="landed-time" aria-hidden="true"></i></a></div>
+</div>
+<div class="transport"><div class="chapters" role="group" aria-label="Select background film">
+<button class="chapter" data-film="0" aria-pressed="true"><small>FILM 01 / 0:11</small><b>Park After Dark</b><i></i></button>
+<button class="chapter" data-film="1" aria-pressed="false"><small>FILM 02 / 0:13</small><b>Mountain Mix</b><i></i></button></div>
+<a class="scroll-cue" href="#gear"><span aria-hidden="true">↓</span> Scroll to shop</a></div>
+</section>
+<section class="studio" id="gear" aria-labelledby="gear-title"><div class="studio-top"><div><p class="eyebrow dark"><span class="rule"></span> Afterlift / Gear studio</p><h2 id="gear-title">THE SETUP<span>.</span></h2></div><p class="intro">Three pieces for a park day, built as 3D studies. Drag a model to turn it, or open it for a closer look. Every piece the riders wear is under Spotted.</p></div>
+<div class="filters" role="group" aria-label="Filter gear"><button data-filter="all" aria-pressed="true">Full setup</button><button data-filter="board" aria-pressed="false">Board</button><button data-filter="jacket" aria-pressed="false">Outerwear</button><button data-filter="goggles" aria-pressed="false">Goggles</button></div>
+<div id="products"></div>
+<p class="credit">The 3D studies are original interpretations of retail gear selected for the style of the films. Prices are in USD, checked Nov 26, 2026.</p>
+</section>
+<section class="studio spotted" id="spotted" aria-labelledby="spotted-title"><div class="studio-top"><div><p class="eyebrow dark"><span class="rule"></span> Afterlift / From the films</p><h2 id="spotted-title">SPOTTED<span>.</span></h2></div><p class="intro">Everything the riders wear in both films, matched to the closest gear we could find in stores: <span id="spotted-count"></span>.</p></div>
+<div class="filters" role="group" aria-label="Filter by film"><button data-spot-film="all" aria-pressed="true">Both films</button><button data-spot-film="0" aria-pressed="false">Park After Dark</button><button data-spot-film="1" aria-pressed="false">Mountain Mix</button></div>
+<div class="filters kinds" role="group" aria-label="Filter by gear"><button data-spot-kind="all" aria-pressed="true">All gear</button><button data-spot-kind="outerwear" aria-pressed="false">Outerwear</button><button data-spot-kind="pants" aria-pressed="false">Pants</button><button data-spot-kind="board" aria-pressed="false">Boards</button><button data-spot-kind="helmet" aria-pressed="false">Helmets</button><button data-spot-kind="goggles" aria-pressed="false">Goggles</button><button data-spot-kind="gloves" aria-pressed="false">Gloves</button></div>
+<div id="looks"></div>
+<p class="credit">No brand is readable on the riders' gear in either film, so each piece links to the closest real product we found by color and cut. None is confirmed as the exact item worn. Prices and stock were checked on each product page on Nov 26, 2026, in USD, and can change. The films belong to their original creators.</p>
+</section>
+</main>
+<footer><a class="brand" href="#top"><i aria-hidden="true"></i>AFTERLIFT</a><a href="#top">Back to films ↑</a></footer>
+<dialog id="cinema" aria-labelledby="film-title"><div class="dialog-bar"><div><p class="eyebrow">Film room</p><h2 id="film-title">Park After Dark</h2></div><button class="close" aria-label="Close film">×</button></div><div class="screen"><video id="film-player" playsinline controls></video><button class="landed" id="room-landed" type="button"><small><b>Landed</b><span class="landed-look"></span></small><strong>Shop this run <i aria-hidden="true">→</i></strong><span class="landed-count"></span><i class="landed-time" aria-hidden="true"></i></button></div><div class="onscreen" aria-live="polite"><p class="eyebrow">On screen now <b id="onscreen-title"></b></p><ul id="onscreen-pieces"></ul></div><div class="cinema-tools"><button id="next-film">Next film</button><button id="onscreen-shop">Shop this look</button><button class="lime" id="film-shop">All gear in this film</button></div></dialog>
+<dialog id="inspector" aria-labelledby="item-title"><div class="dialog-bar"><p class="eyebrow">Gear studio / Product view</p><button class="close" aria-label="Close product">×</button></div><div class="inspection"><div class="inspection-left"><div class="large-stage" id="large-stage"><canvas id="large-model" tabindex="0" aria-label="Interactive gear model"></canvas><div id="photo-panel" hidden><img id="brand-photo" alt=""><p id="photo-message" role="status"></p></div></div>
+<div class="toolbox"><div class="toolrow"><button id="mode-model" aria-pressed="true">3D model</button><button id="mode-film" aria-pressed="false">In the film</button><button id="mode-photo" aria-pressed="false">Product photo</button></div>
+<div class="toolrow" id="view-tools"><button data-view="front">Front</button><button data-view="side">Side</button><button data-view="back">Back</button><button id="spin">Pause spin</button><label>Zoom <input type="range" id="zoom" min="85" max="155" value="100"></label></div></div></div>
+<div class="spec"><p class="eyebrow" id="item-brand"></p><h2 id="item-title"></h2><strong id="item-price"></strong><p class="match-note" id="item-match" hidden></p><p id="item-description"></p><dl id="spec-list"></dl><a class="lime" id="maker" href="#" target="_blank" rel="noopener">View at manufacturer</a><p class="fine">Product photos and pages open online. The film stills and 3D models work offline.</p></div></div></dialog>
+
+</body></html>
